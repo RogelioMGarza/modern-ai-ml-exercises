@@ -15,6 +15,7 @@ hosts the formatted briefs only.
 - [Week 3 Threshold Policy Lab](shared/WEEK_03_THRESHOLD_POLICY_LAB.md) — an ungraded pair activity comparing thresholds and top-k policies under cost and review-capacity constraints.
 - [Week 5 Machine Failure Triage](shared/notebooks/week_05_machine_failure_regularization_lab.ipynb) — an ungraded guided practice comparing near-unpenalized, Ridge, and Lasso logistic regression before applying an inspection-capacity constraint.
 - [Week 10 Clustering Workbook](week-10/) — an ungraded retail-customer clustering walkthrough for offline review and guided in-class discussion.
+- [Week 13 Language Models and Causal Inference Workbooks](week-13/) — two optional, ungraded notebooks for reviewing next-token prediction, retrieval, confounding, experiments, matching, and difference-in-differences.
 
 | Exercise | Course sessions | Core question | Primary method |
 |---|---:|---|---|
