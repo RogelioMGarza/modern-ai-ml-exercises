@@ -8,20 +8,21 @@ after each result.
 
 [![Open Workbook 13A in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/lathrahul/modern-ai-ml-exercises/blob/main/week-13/Workbook_13A_Language_Models_student.ipynb)
 
-Topics include next-token loss, temperature, a small language model, attention,
-semantic search, and Recall@k. Sections 1–5 run with common Python packages.
-The optional final section downloads small Hugging Face models and is best run
-in Colab with internet access.
+Topics include next-token loss, temperature, a step-by-step generation loop,
+attention, semantic search, and Recall@k. Sections 1–5 run with common Python
+packages. The optional final section uses a real tokenizer, embeddings, and
+pipelines; it downloads small Hugging Face models and is best run in Colab with
+internet access.
 
 ## Workbook 13B: Causal inference
 
 [![Open Workbook 13B in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/lathrahul/modern-ai-ml-exercises/blob/main/week-13/Workbook_13B_Causal_Inference_student.ipynb)
 
-Topics include confounding, randomized experiments, propensity-score matching,
-difference-in-differences, collider bias, and the distinction between SHAP and
-causal effects. The notebook runs with NumPy, pandas, scikit-learn, and
-Matplotlib. Its optional SHAP section falls back to permutation importance if
-SHAP is unavailable.
+Topics include confounding, randomized experiments, difference-in-differences,
+collider bias, and the distinction between SHAP and causal effects. The
+matching section is optional enrichment and is not examinable. The notebook
+runs with NumPy, pandas, scikit-learn, and Matplotlib. Its optional SHAP section
+falls back to permutation importance if SHAP is unavailable.
 
 ## Suggested order
 
