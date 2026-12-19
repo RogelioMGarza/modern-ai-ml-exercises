@@ -1,6 +1,6 @@
 # Exercise 00 — First Flight: Week 1 GitHub + Google Colab Lab
 
-[![Open starter notebook in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/lathrahul/modern-ai-ml-exercises/blob/main/exercise-00-tooling-warmup/notebooks/tooling_warmup.ipynb)
+[![Open starter notebook in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/RogelioMGarza/modern-ai-ml-exercises/blob/main/exercise-00-tooling-warmup/notebooks/tooling_warmup.ipynb)
 
 **When:** Launched during Week 1; complete before Week 2
 **Expected effort:** 25–35 guided minutes in class, plus up to 30 minutes afterward
